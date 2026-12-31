@@ -36,6 +36,15 @@ Servono `mpv`, `python3-gi` (GTK 3), `xprop`, `xset` e le librerie X11/XScreenSa
 `capodanno.py` parte subito; `capodanno.py --attesa` aspetta 5 minuti di inattività o la mezzanotte.
 Con mouse o tastiera si esce. La data di mezzanotte è la costante `MIDNIGHT` nel file.
 
+## Accendere e spegnere
+
+`screensaver/interruttore.py` accende o spegne il salvaschermo, anche per i prossimi accessi.
+Copialo con le due icone `salvaschermo-*.png` in `~/.local/share/capodanno/`, poi lancia
+`python3 ~/.local/share/capodanno/interruttore.py --stato`: sulla scrivania compare l'icona
+**Salvaschermo ACCESO / SPENTO**, e ogni clic cambia stato.
+
+<img src="screensaver/salvaschermo-acceso.png" width="96"> <img src="screensaver/salvaschermo-spento.png" width="96">
+
 ## Rigenerare i video
 
 `sh genera.sh` crea le versioni a due monitor (`pano`), 16:9 (`wide`) e verticale (`vert`) in `uscita/`.
