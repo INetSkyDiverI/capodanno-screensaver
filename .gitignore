@@ -1,0 +1,10 @@
+__pycache__/
+*.wav
+*.mp4
+*.log
+uscita/
+vert/
+citta.png
+v4/pano/
+v4/wide/
+v4/vert/

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Capodanno 2027 (salvaschermo)
+Exec=/usr/bin/python3 /home/UTENTE/.local/share/capodanno/capodanno.py --attesa
+Terminal=false
+X-GNOME-Autostart-enabled=true
