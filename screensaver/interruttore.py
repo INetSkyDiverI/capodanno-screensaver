@@ -49,6 +49,9 @@ def main():
     running=watchers()
     if running:
         for pid in running:os.kill(pid,signal.SIGTERM)
+        for _ in range(50):                          # aspetto che si chiuda davvero
+            if not watchers():break
+            time.sleep(.1)
         autostart(False)
     else:
         autostart(True)
